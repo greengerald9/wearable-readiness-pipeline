@@ -5,7 +5,7 @@ A governed decision-support API that turns athlete wearable data into an auditab
 **Live demo**
 - Dashboard: https://readiness-dashboard.bravetree-4bbec2bc.westus2.azurecontainerapps.io
 - API docs: https://readiness-api.bravetree-4bbec2bc.westus2.azurecontainerapps.io/docs
-2-minute demo video: [youtu.be/4XnVXWk6DJs](https://youtu.be/4XnVXWk6DJs)
+- 2-minute demo video: [youtu.be/4XnVXWk6DJs](https://youtu.be/4XnVXWk6DJs)
 
 > Performance decision support only, not a medical device. Any pain report or a zero movement score routes the athlete to a qualified clinician.
 
